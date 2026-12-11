@@ -17,7 +17,7 @@
 ### Have an idea for a software?
 
 > [!TIP]
-> Visit my profile and explore the <a href="https://matiaopris.github.io/#/projects"><kbd><b>Projects</b></kbd></a> section.  
+> Visit my personal website and explore the <a href="https://matiaopris.github.io/#/projects"><kbd><b>Projects</b></kbd></a> section.  
 > You might find something interesting! 😉
 
 [![Visit My Portfolio](https://img.shields.io/badge/Visit_👉-matiaopris.github.io-2563EB?style=for-the-badge)](https://matiaopris.github.io/)
