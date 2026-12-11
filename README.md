@@ -4,9 +4,9 @@
 
 - 🎓 Currently studying at Babeș-Bolyai University.
 - 🏐 Like my status indicates, I'm passionate about volleyball.
-- 💡 Passionate about turning ideas into software.
+- 💡 Curiosity is what powers me to building softwares.
 
-## 🧭 My everyday philosophy
+## 🧭 Living by this quote
 
 - 📚 Learning what I'm curious about.
 - 🛠️ Building what I find interesting.
