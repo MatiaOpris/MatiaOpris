@@ -16,8 +16,7 @@
 
 ### Have an idea for a software?
 
-Visit my profile and explore the **Projects** section.
-
+Visit my profile and explore the [**Projects**](https://matiaopris.github.io/#/projects) section.  
 You might find something interesting! 😉
 
 [![Visit My Portfolio](https://img.shields.io/badge/Visit_👉-matiaopris.github.io-2563EB?style=for-the-badge)](https://matiaopris.github.io/)
