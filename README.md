@@ -1,20 +1,21 @@
-Hi, I'm Matia Opris
-Computer Science Student | Software Engineering | Machine Learning
+### 👋 Hello!
 
-Learning what I'm curious about. Building what I find interesting. Automating what can be improved.
+#### 🚀 Working on some big things right now...
 
-About me
-- Computer Science student at Babeș-Bolyai University.
-- Interested in Software Engineering, AI and Machine Learning.
-- Building projects that combine curiosity with practical solutions.
-Featured projects
-- GamesCentre
-- Connect Four
-- MedConnect
-Tech stack
+- 🎓 Currently studying at Babeș-Bolyai University.
+- 🏐 Like my status indicates, I'm passionate about volleyball.
+- 💡 Passionate about turning ideas into software.
 
-Python · C++ · JavaScript · TypeScript · SQL · Git
+#### 🧭 My everyday philosophy
 
-Connect with me
+- 📚 Learning what I'm curious about.
+- 🛠️ Building what I find interesting.
+- ⚙️ Automating what can be improved.
 
-LinkedIn · Portfolio · Email
+#### 🔎 Explore my projects!
+
+Have an idea for a software? Visit my profile and explore the **Projects** section. You might find something interesting!
+
+<a href="https://matiaopris.github.io/" target="_blank">
+  <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-1E90FF?style=for-the-badge&logoColor=white" alt="Visit My Portfolio"/>
+</a>
