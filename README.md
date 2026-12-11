@@ -16,6 +16,4 @@
 
 Have an idea for a software? Visit my profile and explore the **Projects** section. You might find something interesting!
 
-<a href="https://matiaopris.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-1E90FF?style=for-the-badge&logoColor=white" alt="Visit My Portfolio"/>
-</a>
+[![Visit My Portfolio](https://img.shields.io/badge/Visit_👉-matiaopris.github.io-2563EB?style=for-the-badge)](https://matiaopris.github.io/)
