@@ -4,7 +4,7 @@
 
 - 🎓 Currently studying at Babeș-Bolyai University.
 - 🏐 Like my status indicates, I'm passionate about volleyball.
-- 💡 Curiosity is what powers me to building softwares.
+- 💡 Curiosity drives me to turn ideas into software.
 
 ## 🧭 Living by this quote
 
